@@ -1,0 +1,2011 @@
+{
+  "mode": "single_frequency",
+  "frequency_candidates": [
+    0.020833333333333332
+  ],
+  "selected_frequency": 0.020833333333333332,
+  "summary": {
+    "dataset": "MMU-Iris-Database",
+    "frequency": 0.020833333333333332,
+    "max_subjects": 24,
+    "max_images_per_eye": 4,
+    "max_pairs": 15000,
+    "analysis_kwargs": {
+      "gabor_frequency": 0.020833333333333332,
+      "pupil_binary_method": "mean",
+      "iris_binary_method": "otsu",
+      "iris_detection_method": "projekcje",
+      "pupil_threshold_factor": 3.23,
+      "iris_threshold_factor": 1.47,
+      "pupil_morph_size": 7,
+      "iris_morph_size": 9,
+      "iris_min_scale": 1.65,
+      "iris_max_scale": 4.7,
+      "radial_resolution": 80,
+      "angular_resolution": 384,
+      "excluded_degrees": 26.9,
+      "pupil_sauvola_window": 15,
+      "pupil_sauvola_k": 0.17,
+      "iris_sauvola_window": 25,
+      "iris_sauvola_k": 0.23
+    },
+    "samples_total": 192,
+    "samples_success": 192,
+    "samples_failed": 0,
+    "segmentation_success_rate": 1.0,
+    "mean_pupil_radius": 74.84682544368964,
+    "mean_iris_radius": 129.07291666666666,
+    "pairs_total": 15000,
+    "pairs_total_possible": 18336,
+    "genuine_pairs": 167,
+    "impostor_pairs": 14833,
+    "genuine_raw_mean": 0.20966270583832336,
+    "genuine_rot_mean": 0.19774513473053892,
+    "impostor_raw_mean": 0.3469268072562024,
+    "impostor_rot_mean": 0.3227192100700297,
+    "raw_metrics": {
+      "eer": 0.1499868193229936,
+      "threshold": 0.271484375,
+      "far": 0.150273039843592,
+      "frr": 0.1497005988023952,
+      "accuracy": 0.8497333333333333,
+      "best_accuracy": 0.9912
+    },
+    "rot_metrics": {
+      "eer": 0.16210981260024276,
+      "threshold": 0.25439453125,
+      "far": 0.16254297849389873,
+      "frr": 0.16167664670658682,
+      "accuracy": 0.8374666666666667,
+      "best_accuracy": 0.9912666666666666
+    },
+    "raw_generalization": {
+      "cv_threshold": 0.27587890625,
+      "cv_accuracy": 0.833597383708398,
+      "cv_balanced_accuracy": 0.844884458579672,
+      "cv_far": 0.16665678565190117,
+      "cv_frr": 0.14357429718875503
+    },
+    "rot_generalization": {
+      "cv_threshold": 0.2490234375,
+      "cv_accuracy": 0.8566618818962113,
+      "cv_balanced_accuracy": 0.8329355082243342,
+      "cv_far": 0.14279220787720678,
+      "cv_frr": 0.19133677567412505
+    },
+    "raw_separation": {
+      "mean_gap": 0.13726410141787904,
+      "d_prime": 1.9776188143445437,
+      "normalized_separation": 0.6279806489730486
+    },
+    "rot_separation": {
+      "mean_gap": 0.12497407533949076,
+      "d_prime": 1.9547981238077519,
+      "normalized_separation": 0.6237114696453001
+    },
+    "raw_composite_score": 0.818040995219847,
+    "rot_composite_score": 0.8087880855211785
+  },
+  "samples": [
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval1.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.1274236056607,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval2.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.1851112253223,
+      "iris_radius": 129.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval3.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.37286341717278,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval4.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.97926986802791,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar1.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.3806170614953,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar2.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.59413750343441,
+      "iris_radius": 128.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar3.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.83138046091315,
+      "iris_radius": 122.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar4.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.77140743521157,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional1.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 65.85447077220199,
+      "iris_radius": 113.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional2.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.4257807523041,
+      "iris_radius": 116.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional3.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.4559363247802,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional4.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.07892182605579,
+      "iris_radius": 117.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar1.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.18609654638615,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar2.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.03998692615932,
+      "iris_radius": 120.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar3.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.45174990060046,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar4.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.44360243595334,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl1.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.42518454400164,
+      "iris_radius": 118.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl2.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.28426034575266,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl3.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.13026579448031,
+      "iris_radius": 127.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl4.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.01772007300116,
+      "iris_radius": 118.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr1.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.46478281611799,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr2.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.87125861649467,
+      "iris_radius": 140.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr3.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.65361498875033,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr4.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.84335665853467,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl1.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.06290890416147,
+      "iris_radius": 142.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl2.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.44534086445942,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl3.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.2959662115009,
+      "iris_radius": 145.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl4.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.03443672377524,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr1.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.42700351106427,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr2.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.23930472504941,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr3.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.75469363116845,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr4.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.19445303790452,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lec_1.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.19447360057968,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lecl2.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.30027766359105,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lecl3.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.80997556010313,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lecl4.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.0643721505525,
+      "iris_radius": 129.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr1.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.46186529256606,
+      "iris_radius": 129.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr2.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.62116031619142,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr3.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.67751209904884,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr4.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.80182395520495,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl1.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.95355950862911,
+      "iris_radius": 128.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl2.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.75826899221578,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl3.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.59963199844873,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl4.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.03066564190867,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr1.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 65.99846714394299,
+      "iris_radius": 112.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr2.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.31489756120745,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr3.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.49173932917458,
+      "iris_radius": 120.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr4.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.66043458817997,
+      "iris_radius": 129.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel1.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.73703229379281,
+      "iris_radius": 141.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel2.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.3130821199314,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel3.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.82667211949888,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel4.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 82.81425831546413,
+      "iris_radius": 148.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker1.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.45764609134956,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker2.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.83250702326562,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker3.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 82.0488002936677,
+      "iris_radius": 142.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker4.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.11410358508313,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl1.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.18590725459711,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl2.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.61330469115103,
+      "iris_radius": 116.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl3.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.32273122838374,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl4.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.01696390009128,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr1.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.14854032441382,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr2.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.7312079583798,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr3.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.73782259843112,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr4.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.87840284231855,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl1.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.64361451253338,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl2.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.32320681332524,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl3.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.4527029698454,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl4.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.5900216278697,
+      "iris_radius": 116.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr1.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.59196401169227,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr2.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.58631742373545,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr3.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.86054774965211,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr4.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.69320237896426,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl1.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.64048611698611,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl2.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.97664222676978,
+      "iris_radius": 127.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl3.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.53564454613515,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl4.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.67867723565372,
+      "iris_radius": 118.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr1.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.21512387693043,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr2.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.997755021413,
+      "iris_radius": 120.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr3.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.90615451954802,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr4.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.6782987918296,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl1.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.30665371041106,
+      "iris_radius": 135.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl2.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.34871766461079,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl3.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.1040263793591,
+      "iris_radius": 142.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl4.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.45074405235853,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr1.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.90540310489985,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr2.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.40203979588814,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr3.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.061886578469,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr4.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.89110388952936,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl1.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.38770557582298,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl2.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.11402470093803,
+      "iris_radius": 129.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl3.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.41065538699597,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl4.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.38742056778636,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr1.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.96734071116678,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr2.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.13487904923757,
+      "iris_radius": 127.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr3.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.0745040299875,
+      "iris_radius": 127.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr4.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.85226453026564,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl1.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.15320471330436,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl2.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.25404301304334,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl3.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.73036173641087,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl4.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.7159707163794,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr1.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.3156309206904,
+      "iris_radius": 143.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr2.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.64519535953336,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr3.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.6473054755078,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr4.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.33192388589242,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl1.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.42240017380834,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl2.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.44253684488666,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl3.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.84261006627973,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl4.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.41403467075811,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr1.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.53365312553252,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr2.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.83693638027158,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr3.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 82.2226797093903,
+      "iris_radius": 144.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr4.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.85987289748623,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil1.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.67498461349142,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil2.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.33019866780946,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil3.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.03150639898284,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil4.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.87554665568655,
+      "iris_radius": 140.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir1.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.572851871979,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir2.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.74727674265888,
+      "iris_radius": 140.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir3.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.76511267531076,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir4.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.02152996797734,
+      "iris_radius": 129.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil1.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.41780764696549,
+      "iris_radius": 122.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil2.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 66.93254027141842,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil3.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.0932924782645,
+      "iris_radius": 113.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil4.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.9492376476938,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir1.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.14726508819741,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir2.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.41279307248787,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir3.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.85732821016653,
+      "iris_radius": 135.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir4.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.67995568804467,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\left\\ngkokwhyl1.bmp",
+      "subject": "24",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.2441461225897,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\left\\ngkokwhyl2.bmp",
+      "subject": "24",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.70286112587749,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\left\\ngkokwhyl3.bmp",
+      "subject": "24",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.96352606064234,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\left\\ngkokwhyl4.bmp",
+      "subject": "24",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.11081930183,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\right\\ngkokwhyr1.bmp",
+      "subject": "24",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.42912885400689,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\right\\ngkokwhyr2.bmp",
+      "subject": "24",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.70454234022257,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\right\\ngkokwhyr3.bmp",
+      "subject": "24",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.262040396433,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\24\\right\\ngkokwhyr4.bmp",
+      "subject": "24",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.18366305004348,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\left\\nkll1.bmp",
+      "subject": "25",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.7415885375243,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\left\\nkll2.bmp",
+      "subject": "25",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.68613478868376,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\left\\nkll3.bmp",
+      "subject": "25",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.71811068407719,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\left\\nkll4.bmp",
+      "subject": "25",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.6047407685449,
+      "iris_radius": 122.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\right\\nklr1.bmp",
+      "subject": "25",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.48822323859822,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\right\\nklr2.bmp",
+      "subject": "25",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.26587360475175,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\right\\nklr3.bmp",
+      "subject": "25",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.43845306058866,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\25\\right\\nklr4.bmp",
+      "subject": "25",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.62176093481857,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\left\\norazal1.bmp",
+      "subject": "26",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.2142770031374,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\left\\norazal2.bmp",
+      "subject": "26",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.96883535428731,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\left\\norazal3.bmp",
+      "subject": "26",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.61329310383803,
+      "iris_radius": 126.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\left\\norazal4.bmp",
+      "subject": "26",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.79150040900453,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\right\\norazar1.bmp",
+      "subject": "26",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.52902312591903,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\right\\norazar2.bmp",
+      "subject": "26",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.7362102198778,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\right\\norazar3.bmp",
+      "subject": "26",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.24522750580394,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\26\\right\\norazar4.bmp",
+      "subject": "26",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.58527059374849,
+      "iris_radius": 140.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\left\\norsuhaidahl1.bmp",
+      "subject": "27",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.07864854889591,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\left\\norsuhaidahl2.bmp",
+      "subject": "27",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.29852003255233,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\left\\norsuhaidahl3.bmp",
+      "subject": "27",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.56979325790819,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\left\\norsuhaidahl4.bmp",
+      "subject": "27",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.29178111439627,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\right\\norsuhaidahr1.bmp",
+      "subject": "27",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.86654155662346,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\right\\norsuhaidahr2.bmp",
+      "subject": "27",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.32538932423192,
+      "iris_radius": 127.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\right\\norsuhaidahr3.bmp",
+      "subject": "27",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.63264702577172,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\27\\right\\norsuhaidahr4.bmp",
+      "subject": "27",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.74530053394462,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\left\\ongbll1.bmp",
+      "subject": "28",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.86957447856979,
+      "iris_radius": 130.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\left\\ongbll2.bmp",
+      "subject": "28",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.08470384570263,
+      "iris_radius": 133.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\left\\ongbll3.bmp",
+      "subject": "28",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.40242369067336,
+      "iris_radius": 134.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\left\\ongbll4.bmp",
+      "subject": "28",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.2527319582694,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\right\\ongblr1.bmp",
+      "subject": "28",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 81.21132362784597,
+      "iris_radius": 135.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\right\\ongblr2.bmp",
+      "subject": "28",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.31662568814811,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\right\\ongblr3.bmp",
+      "subject": "28",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.67846840133278,
+      "iris_radius": 128.0
+    },
+    {
+      "path": "MMU-Iris-Database\\28\\right\\ongblr4.bmp",
+      "subject": "28",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.03488075492253,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\left\\pcll1.bmp",
+      "subject": "29",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.96660833899018,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\left\\pcll2.bmp",
+      "subject": "29",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.41054590378359,
+      "iris_radius": 135.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\left\\pcll3.bmp",
+      "subject": "29",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.3292185249929,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\left\\pcll4.bmp",
+      "subject": "29",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.796386895091,
+      "iris_radius": 135.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\right\\pclr1.bmp",
+      "subject": "29",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.8495823582615,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\right\\pclr2.bmp",
+      "subject": "29",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.3853195613387,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\right\\pclr3.bmp",
+      "subject": "29",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.01173463614747,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\29\\right\\pclr4.bmp",
+      "subject": "29",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.80056370112568,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\left\\chingycl1.bmp",
+      "subject": "3",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.23797650094595,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\left\\chingycl2.bmp",
+      "subject": "3",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.4886317040099,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\left\\chingycl3.bmp",
+      "subject": "3",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.69891559486588,
+      "iris_radius": 118.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\left\\chingycl4.bmp",
+      "subject": "3",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.68353178330564,
+      "iris_radius": 118.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\right\\chingycr1.bmp",
+      "subject": "3",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.24697988277107,
+      "iris_radius": 138.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\right\\chingycr2.bmp",
+      "subject": "3",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.73647242105488,
+      "iris_radius": 136.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\right\\chingycr3.bmp",
+      "subject": "3",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.997755021413,
+      "iris_radius": 139.0
+    },
+    {
+      "path": "MMU-Iris-Database\\3\\right\\chingycr4.bmp",
+      "subject": "3",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.61587819098725,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\left\\philipl1.bmp",
+      "subject": "30",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 47.972698606750605,
+      "iris_radius": 87.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\left\\philipl2.bmp",
+      "subject": "30",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.5516261629928,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\left\\philipl3.bmp",
+      "subject": "30",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 52.2087961370344,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\left\\philipl4.bmp",
+      "subject": "30",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.0622950144246,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\right\\philipr1.bmp",
+      "subject": "30",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.40246828446607,
+      "iris_radius": 132.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\right\\philipr2.bmp",
+      "subject": "30",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.12581304814769,
+      "iris_radius": 137.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\right\\philipr3.bmp",
+      "subject": "30",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.48361840471114,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\30\\right\\philipr4.bmp",
+      "subject": "30",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.12973199997923,
+      "iris_radius": 126.0
+    }
+  ]
+}

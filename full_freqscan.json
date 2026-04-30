@@ -1,0 +1,1870 @@
+{
+  "mode": "frequency_search",
+  "frequency_candidates": [
+    0.0078125,
+    0.010416666666666666,
+    0.015625,
+    0.020833333333333332,
+    0.03125,
+    0.041666666666666664
+  ],
+  "selected_frequency": 0.020833333333333332,
+  "summary": {
+    "dataset": "MMU-Iris-Database",
+    "frequency": 0.020833333333333332,
+    "max_subjects": 16,
+    "max_images_per_eye": 4,
+    "max_pairs": 8000,
+    "analysis_kwargs": {
+      "gabor_frequency": 0.020833333333333332,
+      "pupil_binary_method": "mean",
+      "iris_binary_method": "mean",
+      "iris_detection_method": "autorska",
+      "pupil_threshold_factor": 3.6,
+      "iris_threshold_factor": 1.65,
+      "pupil_morph_size": 5,
+      "iris_morph_size": 9,
+      "iris_min_scale": 1.8,
+      "iris_max_scale": 4.8,
+      "radial_resolution": 64,
+      "angular_resolution": 512,
+      "excluded_degrees": 35.0,
+      "pupil_sauvola_window": 15,
+      "pupil_sauvola_k": 0.2,
+      "iris_sauvola_window": 21,
+      "iris_sauvola_k": 0.18
+    },
+    "samples_total": 128,
+    "samples_success": 128,
+    "samples_failed": 0,
+    "segmentation_success_rate": 1.0,
+    "mean_pupil_radius": 71.28672929347353,
+    "mean_iris_radius": 102.8984375,
+    "pairs_total": 8000,
+    "pairs_total_possible": 8128,
+    "genuine_pairs": 168,
+    "impostor_pairs": 7832,
+    "genuine_raw_mean": 0.25247918991815477,
+    "genuine_rot_mean": 0.2383480980282738,
+    "impostor_raw_mean": 0.343439150879405,
+    "impostor_rot_mean": 0.3180800721399387,
+    "raw_metrics": {
+      "eer": 0.27422600807432274,
+      "threshold": 0.294921875,
+      "far": 0.2746424923391216,
+      "frr": 0.27380952380952384,
+      "accuracy": 0.725375,
+      "best_accuracy": 0.983
+    },
+    "rot_metrics": {
+      "eer": 0.27237462911620214,
+      "threshold": 0.271484375,
+      "far": 0.2709397344228805,
+      "frr": 0.27380952380952384,
+      "accuracy": 0.729,
+      "best_accuracy": 0.982125
+    },
+    "raw_generalization": {
+      "cv_threshold": 0.26513671875,
+      "cv_accuracy": 0.8665,
+      "cv_balanced_accuracy": 0.7716389415827618,
+      "cv_far": 0.129341164453524,
+      "cv_frr": 0.3273809523809524
+    },
+    "rot_generalization": {
+      "cv_threshold": 0.255615234375,
+      "cv_accuracy": 0.816625,
+      "cv_balanced_accuracy": 0.7403418211002482,
+      "cv_far": 0.18003064351378958,
+      "cv_frr": 0.3392857142857143
+    },
+    "raw_separation": {
+      "mean_gap": 0.09095996096125025,
+      "d_prime": 1.116523847960334,
+      "normalized_separation": 0.427797268089832
+    },
+    "rot_separation": {
+      "mean_gap": 0.07973197411166491,
+      "d_prime": 1.063505712446525,
+      "normalized_separation": 0.41242586648805657
+    },
+    "raw_composite_score": 0.7165337227944827,
+    "rot_composite_score": 0.6981811580244949
+  },
+  "samples": [
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval1.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.78039550910428,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval2.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.15002082938541,
+      "iris_radius": 102.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval3.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.16840764110427,
+      "iris_radius": 92.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\left\\aeval4.bmp",
+      "subject": "1",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 58.07573849254487,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar1.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.04551913676798,
+      "iris_radius": 96.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar2.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.08183973106667,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar3.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.17396303746374,
+      "iris_radius": 104.0
+    },
+    {
+      "path": "MMU-Iris-Database\\1\\right\\aevar4.bmp",
+      "subject": "1",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.21918211923288,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional1.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 62.243969643001634,
+      "iris_radius": 85.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional2.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 56.034944908573216,
+      "iris_radius": 101.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional3.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 62.13977715058119,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\left\\fional4.bmp",
+      "subject": "10",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 56.82512867526856,
+      "iris_radius": 107.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar1.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 57.44964166891943,
+      "iris_radius": 105.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar2.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 57.14811372539496,
+      "iris_radius": 102.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar3.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 59.681520411559234,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\10\\right\\fionar4.bmp",
+      "subject": "10",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.65476952287644,
+      "iris_radius": 105.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl1.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.59915565571207,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl2.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.11665178463306,
+      "iris_radius": 125.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl3.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.20988412458964,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\left\\hockl4.bmp",
+      "subject": "11",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.668428980271,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr1.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.09123005799583,
+      "iris_radius": 98.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr2.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.33779764903935,
+      "iris_radius": 96.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr3.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.85435493478312,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\11\\right\\hockr4.bmp",
+      "subject": "11",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.56040200483305,
+      "iris_radius": 107.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl1.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.8550060034821,
+      "iris_radius": 90.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl2.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 63.51926381769834,
+      "iris_radius": 78.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl3.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.39111236354971,
+      "iris_radius": 87.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\left\\kelvinl4.bmp",
+      "subject": "12",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.94366154184576,
+      "iris_radius": 82.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr1.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.65982753523815,
+      "iris_radius": 94.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr2.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.28682245507002,
+      "iris_radius": 83.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr3.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.17230249636218,
+      "iris_radius": 80.0
+    },
+    {
+      "path": "MMU-Iris-Database\\12\\right\\kelvinr4.bmp",
+      "subject": "12",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.83622129815043,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lec_1.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.43439356538646,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lecl2.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 80.21018043369553,
+      "iris_radius": 100.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lecl3.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.66424952915871,
+      "iris_radius": 108.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\left\\lecl4.bmp",
+      "subject": "13",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.03236581418584,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr1.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.805821874225,
+      "iris_radius": 114.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr2.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.47015103705748,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr3.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.42947314125847,
+      "iris_radius": 109.0
+    },
+    {
+      "path": "MMU-Iris-Database\\13\\right\\lecr4.bmp",
+      "subject": "13",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.24241020810469,
+      "iris_radius": 113.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl1.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.38851641603911,
+      "iris_radius": 95.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl2.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.79653679125089,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl3.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.04232022864632,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\left\\liujwl4.bmp",
+      "subject": "14",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.90629148117971,
+      "iris_radius": 105.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr1.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 55.660328370997114,
+      "iris_radius": 100.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr2.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 57.99456423926515,
+      "iris_radius": 109.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr3.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 61.66003139862567,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\14\\right\\liujwr4.bmp",
+      "subject": "14",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.55997841651869,
+      "iris_radius": 98.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel1.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.52895760535061,
+      "iris_radius": 96.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel2.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.1325725365638,
+      "iris_radius": 104.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel3.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.01897791374266,
+      "iris_radius": 100.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\left\\lokel4.bmp",
+      "subject": "15",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.01322548472697,
+      "iris_radius": 95.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker1.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.50875424341115,
+      "iris_radius": 95.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker2.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.04862404994803,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker3.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.0250900216308,
+      "iris_radius": 108.0
+    },
+    {
+      "path": "MMU-Iris-Database\\15\\right\\loker4.bmp",
+      "subject": "15",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.62427931256956,
+      "iris_radius": 131.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl1.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.56384247027087,
+      "iris_radius": 121.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl2.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 66.6791046746939,
+      "iris_radius": 83.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl3.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.14077179983092,
+      "iris_radius": 97.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\left\\lowyfl4.bmp",
+      "subject": "16",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.84222672595537,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr1.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.74279805294081,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr2.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.75505312170665,
+      "iris_radius": 123.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr3.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.13273505959526,
+      "iris_radius": 112.0
+    },
+    {
+      "path": "MMU-Iris-Database\\16\\right\\lowyfr4.bmp",
+      "subject": "16",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.99111046675108,
+      "iris_radius": 100.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl1.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.20898689531299,
+      "iris_radius": 105.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl2.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 67.79514702390266,
+      "iris_radius": 100.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl3.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 66.28868099536514,
+      "iris_radius": 119.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\left\\lpjl4.bmp",
+      "subject": "17",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 66.92443343875759,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr1.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.80297401347661,
+      "iris_radius": 101.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr2.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 66.4382466651013,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr3.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 62.72162196199085,
+      "iris_radius": 113.0
+    },
+    {
+      "path": "MMU-Iris-Database\\17\\right\\lpjr4.bmp",
+      "subject": "17",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.684169426483,
+      "iris_radius": 98.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl1.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.0411589513624,
+      "iris_radius": 87.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl2.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.0488067156094,
+      "iris_radius": 90.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl3.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.64033014360847,
+      "iris_radius": 107.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\left\\mahskl4.bmp",
+      "subject": "18",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.68457811966947,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr1.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.11817465180364,
+      "iris_radius": 88.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr2.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.43164778454165,
+      "iris_radius": 124.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr3.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.58053510902037,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\18\\right\\mahskr4.bmp",
+      "subject": "18",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.50978459730824,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl1.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.3120317041243,
+      "iris_radius": 100.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl2.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.83343774325054,
+      "iris_radius": 102.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl3.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.07736935503765,
+      "iris_radius": 96.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\left\\maranl4.bmp",
+      "subject": "19",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.0250605600966,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr1.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.82192889731563,
+      "iris_radius": 97.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr2.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.30481118754822,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr3.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.346557302836,
+      "iris_radius": 88.0
+    },
+    {
+      "path": "MMU-Iris-Database\\19\\right\\maranr4.bmp",
+      "subject": "19",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.24761346437965,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl1.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 70.78942847986997,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl2.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.08259368029854,
+      "iris_radius": 107.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl3.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.48946188188927,
+      "iris_radius": 104.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\left\\bryanl4.bmp",
+      "subject": "2",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.52044374900366,
+      "iris_radius": 92.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr1.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.87100523057266,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr2.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 69.47369246493207,
+      "iris_radius": 108.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr3.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.55873936640269,
+      "iris_radius": 94.0
+    },
+    {
+      "path": "MMU-Iris-Database\\2\\right\\bryanr4.bmp",
+      "subject": "2",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.08568571566725,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl1.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.77512741357971,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl2.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.5516261629928,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl3.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.24663542417147,
+      "iris_radius": 96.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\left\\masl4.bmp",
+      "subject": "20",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.7422897055062,
+      "iris_radius": 108.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr1.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.54184135153633,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr2.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.23143954016183,
+      "iris_radius": 99.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr3.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.4896225691245,
+      "iris_radius": 96.0
+    },
+    {
+      "path": "MMU-Iris-Database\\20\\right\\masr4.bmp",
+      "subject": "20",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.51084298122417,
+      "iris_radius": 106.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl1.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.01982229418455,
+      "iris_radius": 114.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl2.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.45597743487032,
+      "iris_radius": 92.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl3.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.08450343375556,
+      "iris_radius": 108.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\left\\mazwanl4.bmp",
+      "subject": "21",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.84240880645167,
+      "iris_radius": 99.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr1.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.27596858078378,
+      "iris_radius": 115.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr2.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 76.96785461709446,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr3.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.65805846379563,
+      "iris_radius": 102.0
+    },
+    {
+      "path": "MMU-Iris-Database\\21\\right\\mazwanr4.bmp",
+      "subject": "21",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 79.41503721059495,
+      "iris_radius": 95.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil1.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 73.6836946971993,
+      "iris_radius": 85.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil2.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 74.06140616199502,
+      "iris_radius": 89.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil3.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.06826888864829,
+      "iris_radius": 87.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\left\\mimil4.bmp",
+      "subject": "22",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.42883388126286,
+      "iris_radius": 88.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir1.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 77.42531360435963,
+      "iris_radius": 111.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir2.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 78.16939189154483,
+      "iris_radius": 110.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir3.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.33332060943788,
+      "iris_radius": 87.0
+    },
+    {
+      "path": "MMU-Iris-Database\\22\\right\\mimir4.bmp",
+      "subject": "22",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 75.57739943468265,
+      "iris_radius": 94.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil1.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 68.51313629878527,
+      "iris_radius": 105.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil2.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 65.72333766586486,
+      "iris_radius": 118.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil3.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.95758745117,
+      "iris_radius": 116.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\left\\minglil4.bmp",
+      "subject": "23",
+      "eye": "left",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 64.35661187005773,
+      "iris_radius": 116.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir1.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.24317792323946,
+      "iris_radius": 97.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir2.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.74317792323946,
+      "iris_radius": 116.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir3.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 72.05586180748453,
+      "iris_radius": 103.0
+    },
+    {
+      "path": "MMU-Iris-Database\\23\\right\\minglir4.bmp",
+      "subject": "23",
+      "eye": "right",
+      "success": true,
+      "reason": null,
+      "code_bits": 2048,
+      "pupil_radius": 71.77184479789153,
+      "iris_radius": 129.0
+    }
+  ],
+  "experiments": [
+    {
+      "dataset": "MMU-Iris-Database",
+      "frequency": 0.0078125,
+      "max_subjects": 16,
+      "max_images_per_eye": 4,
+      "max_pairs": 8000,
+      "analysis_kwargs": {
+        "gabor_frequency": 0.0078125,
+        "pupil_binary_method": "mean",
+        "iris_binary_method": "mean",
+        "iris_detection_method": "autorska",
+        "pupil_threshold_factor": 3.6,
+        "iris_threshold_factor": 1.65,
+        "pupil_morph_size": 5,
+        "iris_morph_size": 9,
+        "iris_min_scale": 1.8,
+        "iris_max_scale": 4.8,
+        "radial_resolution": 64,
+        "angular_resolution": 512,
+        "excluded_degrees": 35.0,
+        "pupil_sauvola_window": 15,
+        "pupil_sauvola_k": 0.2,
+        "iris_sauvola_window": 21,
+        "iris_sauvola_k": 0.18
+      },
+      "samples_total": 128,
+      "samples_success": 128,
+      "samples_failed": 0,
+      "segmentation_success_rate": 1.0,
+      "mean_pupil_radius": 71.28672929347353,
+      "mean_iris_radius": 102.8984375,
+      "pairs_total": 8000,
+      "pairs_total_possible": 8128,
+      "genuine_pairs": 168,
+      "impostor_pairs": 7832,
+      "genuine_raw_mean": 0.08314732142857142,
+      "genuine_rot_mean": 0.07492210751488096,
+      "impostor_raw_mean": 0.14339602103150537,
+      "impostor_rot_mean": 0.12449507279829546,
+      "raw_metrics": {
+        "eer": 0.2478932584269663,
+        "threshold": 0.10107421875,
+        "far": 0.24578651685393257,
+        "frr": 0.25,
+        "accuracy": 0.754125,
+        "best_accuracy": 0.97925
+      },
+      "rot_metrics": {
+        "eer": 0.2800111873145581,
+        "threshold": 0.08935546875,
+        "far": 0.2802604698672114,
+        "frr": 0.27976190476190477,
+        "accuracy": 0.71975,
+        "best_accuracy": 0.97925
+      },
+      "raw_generalization": {
+        "cv_threshold": 0.083740234375,
+        "cv_accuracy": 0.8580000000000001,
+        "cv_balanced_accuracy": 0.7498236781944647,
+        "cv_far": 0.1372574055158325,
+        "cv_frr": 0.36309523809523814
+      },
+      "rot_generalization": {
+        "cv_threshold": 0.082763671875,
+        "cv_accuracy": 0.7649999999999999,
+        "cv_balanced_accuracy": 0.7110632812880004,
+        "cv_far": 0.23263534218590398,
+        "cv_frr": 0.34523809523809523
+      },
+      "raw_separation": {
+        "mean_gap": 0.06024869960293394,
+        "d_prime": 1.0170319122981908,
+        "normalized_separation": 0.39861259782769376
+      },
+      "rot_separation": {
+        "mean_gap": 0.0495729652834145,
+        "d_prime": 0.9056596569882981,
+        "normalized_separation": 0.36417367605629625
+      },
+      "raw_composite_score": 0.7050557069773778,
+      "rot_composite_score": 0.6723641383923479
+    },
+    {
+      "dataset": "MMU-Iris-Database",
+      "frequency": 0.010416666666666666,
+      "max_subjects": 16,
+      "max_images_per_eye": 4,
+      "max_pairs": 8000,
+      "analysis_kwargs": {
+        "gabor_frequency": 0.010416666666666666,
+        "pupil_binary_method": "mean",
+        "iris_binary_method": "mean",
+        "iris_detection_method": "autorska",
+        "pupil_threshold_factor": 3.6,
+        "iris_threshold_factor": 1.65,
+        "pupil_morph_size": 5,
+        "iris_morph_size": 9,
+        "iris_min_scale": 1.8,
+        "iris_max_scale": 4.8,
+        "radial_resolution": 64,
+        "angular_resolution": 512,
+        "excluded_degrees": 35.0,
+        "pupil_sauvola_window": 15,
+        "pupil_sauvola_k": 0.2,
+        "iris_sauvola_window": 21,
+        "iris_sauvola_k": 0.18
+      },
+      "samples_total": 128,
+      "samples_success": 128,
+      "samples_failed": 0,
+      "segmentation_success_rate": 1.0,
+      "mean_pupil_radius": 71.28672929347353,
+      "mean_iris_radius": 102.8984375,
+      "pairs_total": 8000,
+      "pairs_total_possible": 8128,
+      "genuine_pairs": 168,
+      "impostor_pairs": 7832,
+      "genuine_raw_mean": 0.08314732142857142,
+      "genuine_rot_mean": 0.07492210751488096,
+      "impostor_raw_mean": 0.14339602103150537,
+      "impostor_rot_mean": 0.12449507279829546,
+      "raw_metrics": {
+        "eer": 0.2478932584269663,
+        "threshold": 0.10107421875,
+        "far": 0.24578651685393257,
+        "frr": 0.25,
+        "accuracy": 0.754125,
+        "best_accuracy": 0.97925
+      },
+      "rot_metrics": {
+        "eer": 0.2800111873145581,
+        "threshold": 0.08935546875,
+        "far": 0.2802604698672114,
+        "frr": 0.27976190476190477,
+        "accuracy": 0.71975,
+        "best_accuracy": 0.97925
+      },
+      "raw_generalization": {
+        "cv_threshold": 0.083740234375,
+        "cv_accuracy": 0.8580000000000001,
+        "cv_balanced_accuracy": 0.7498236781944647,
+        "cv_far": 0.1372574055158325,
+        "cv_frr": 0.36309523809523814
+      },
+      "rot_generalization": {
+        "cv_threshold": 0.082763671875,
+        "cv_accuracy": 0.7649999999999999,
+        "cv_balanced_accuracy": 0.7110632812880004,
+        "cv_far": 0.23263534218590398,
+        "cv_frr": 0.34523809523809523
+      },
+      "raw_separation": {
+        "mean_gap": 0.06024869960293394,
+        "d_prime": 1.0170319122981908,
+        "normalized_separation": 0.39861259782769376
+      },
+      "rot_separation": {
+        "mean_gap": 0.0495729652834145,
+        "d_prime": 0.9056596569882981,
+        "normalized_separation": 0.36417367605629625
+      },
+      "raw_composite_score": 0.7050557069773778,
+      "rot_composite_score": 0.6723641383923479
+    },
+    {
+      "dataset": "MMU-Iris-Database",
+      "frequency": 0.015625,
+      "max_subjects": 16,
+      "max_images_per_eye": 4,
+      "max_pairs": 8000,
+      "analysis_kwargs": {
+        "gabor_frequency": 0.015625,
+        "pupil_binary_method": "mean",
+        "iris_binary_method": "mean",
+        "iris_detection_method": "autorska",
+        "pupil_threshold_factor": 3.6,
+        "iris_threshold_factor": 1.65,
+        "pupil_morph_size": 5,
+        "iris_morph_size": 9,
+        "iris_min_scale": 1.8,
+        "iris_max_scale": 4.8,
+        "radial_resolution": 64,
+        "angular_resolution": 512,
+        "excluded_degrees": 35.0,
+        "pupil_sauvola_window": 15,
+        "pupil_sauvola_k": 0.2,
+        "iris_sauvola_window": 21,
+        "iris_sauvola_k": 0.18
+      },
+      "samples_total": 128,
+      "samples_success": 128,
+      "samples_failed": 0,
+      "segmentation_success_rate": 1.0,
+      "mean_pupil_radius": 71.28672929347353,
+      "mean_iris_radius": 102.8984375,
+      "pairs_total": 8000,
+      "pairs_total_possible": 8128,
+      "genuine_pairs": 168,
+      "impostor_pairs": 7832,
+      "genuine_raw_mean": 0.08314732142857142,
+      "genuine_rot_mean": 0.07492210751488096,
+      "impostor_raw_mean": 0.14339602103150537,
+      "impostor_rot_mean": 0.12449507279829546,
+      "raw_metrics": {
+        "eer": 0.2478932584269663,
+        "threshold": 0.10107421875,
+        "far": 0.24578651685393257,
+        "frr": 0.25,
+        "accuracy": 0.754125,
+        "best_accuracy": 0.97925
+      },
+      "rot_metrics": {
+        "eer": 0.2800111873145581,
+        "threshold": 0.08935546875,
+        "far": 0.2802604698672114,
+        "frr": 0.27976190476190477,
+        "accuracy": 0.71975,
+        "best_accuracy": 0.97925
+      },
+      "raw_generalization": {
+        "cv_threshold": 0.083740234375,
+        "cv_accuracy": 0.8580000000000001,
+        "cv_balanced_accuracy": 0.7498236781944647,
+        "cv_far": 0.1372574055158325,
+        "cv_frr": 0.36309523809523814
+      },
+      "rot_generalization": {
+        "cv_threshold": 0.082763671875,
+        "cv_accuracy": 0.7649999999999999,
+        "cv_balanced_accuracy": 0.7110632812880004,
+        "cv_far": 0.23263534218590398,
+        "cv_frr": 0.34523809523809523
+      },
+      "raw_separation": {
+        "mean_gap": 0.06024869960293394,
+        "d_prime": 1.0170319122981908,
+        "normalized_separation": 0.39861259782769376
+      },
+      "rot_separation": {
+        "mean_gap": 0.0495729652834145,
+        "d_prime": 0.9056596569882981,
+        "normalized_separation": 0.36417367605629625
+      },
+      "raw_composite_score": 0.7050557069773778,
+      "rot_composite_score": 0.6723641383923479
+    },
+    {
+      "dataset": "MMU-Iris-Database",
+      "frequency": 0.020833333333333332,
+      "max_subjects": 16,
+      "max_images_per_eye": 4,
+      "max_pairs": 8000,
+      "analysis_kwargs": {
+        "gabor_frequency": 0.020833333333333332,
+        "pupil_binary_method": "mean",
+        "iris_binary_method": "mean",
+        "iris_detection_method": "autorska",
+        "pupil_threshold_factor": 3.6,
+        "iris_threshold_factor": 1.65,
+        "pupil_morph_size": 5,
+        "iris_morph_size": 9,
+        "iris_min_scale": 1.8,
+        "iris_max_scale": 4.8,
+        "radial_resolution": 64,
+        "angular_resolution": 512,
+        "excluded_degrees": 35.0,
+        "pupil_sauvola_window": 15,
+        "pupil_sauvola_k": 0.2,
+        "iris_sauvola_window": 21,
+        "iris_sauvola_k": 0.18
+      },
+      "samples_total": 128,
+      "samples_success": 128,
+      "samples_failed": 0,
+      "segmentation_success_rate": 1.0,
+      "mean_pupil_radius": 71.28672929347353,
+      "mean_iris_radius": 102.8984375,
+      "pairs_total": 8000,
+      "pairs_total_possible": 8128,
+      "genuine_pairs": 168,
+      "impostor_pairs": 7832,
+      "genuine_raw_mean": 0.25247918991815477,
+      "genuine_rot_mean": 0.2383480980282738,
+      "impostor_raw_mean": 0.343439150879405,
+      "impostor_rot_mean": 0.3180800721399387,
+      "raw_metrics": {
+        "eer": 0.27422600807432274,
+        "threshold": 0.294921875,
+        "far": 0.2746424923391216,
+        "frr": 0.27380952380952384,
+        "accuracy": 0.725375,
+        "best_accuracy": 0.983
+      },
+      "rot_metrics": {
+        "eer": 0.27237462911620214,
+        "threshold": 0.271484375,
+        "far": 0.2709397344228805,
+        "frr": 0.27380952380952384,
+        "accuracy": 0.729,
+        "best_accuracy": 0.982125
+      },
+      "raw_generalization": {
+        "cv_threshold": 0.26513671875,
+        "cv_accuracy": 0.8665,
+        "cv_balanced_accuracy": 0.7716389415827618,
+        "cv_far": 0.129341164453524,
+        "cv_frr": 0.3273809523809524
+      },
+      "rot_generalization": {
+        "cv_threshold": 0.255615234375,
+        "cv_accuracy": 0.816625,
+        "cv_balanced_accuracy": 0.7403418211002482,
+        "cv_far": 0.18003064351378958,
+        "cv_frr": 0.3392857142857143
+      },
+      "raw_separation": {
+        "mean_gap": 0.09095996096125025,
+        "d_prime": 1.116523847960334,
+        "normalized_separation": 0.427797268089832
+      },
+      "rot_separation": {
+        "mean_gap": 0.07973197411166491,
+        "d_prime": 1.063505712446525,
+        "normalized_separation": 0.41242586648805657
+      },
+      "raw_composite_score": 0.7165337227944827,
+      "rot_composite_score": 0.6981811580244949
+    },
+    {
+      "dataset": "MMU-Iris-Database",
+      "frequency": 0.03125,
+      "max_subjects": 16,
+      "max_images_per_eye": 4,
+      "max_pairs": 8000,
+      "analysis_kwargs": {
+        "gabor_frequency": 0.03125,
+        "pupil_binary_method": "mean",
+        "iris_binary_method": "mean",
+        "iris_detection_method": "autorska",
+        "pupil_threshold_factor": 3.6,
+        "iris_threshold_factor": 1.65,
+        "pupil_morph_size": 5,
+        "iris_morph_size": 9,
+        "iris_min_scale": 1.8,
+        "iris_max_scale": 4.8,
+        "radial_resolution": 64,
+        "angular_resolution": 512,
+        "excluded_degrees": 35.0,
+        "pupil_sauvola_window": 15,
+        "pupil_sauvola_k": 0.2,
+        "iris_sauvola_window": 21,
+        "iris_sauvola_k": 0.18
+      },
+      "samples_total": 128,
+      "samples_success": 128,
+      "samples_failed": 0,
+      "segmentation_success_rate": 1.0,
+      "mean_pupil_radius": 71.28672929347353,
+      "mean_iris_radius": 102.8984375,
+      "pairs_total": 8000,
+      "pairs_total_possible": 8128,
+      "genuine_pairs": 168,
+      "impostor_pairs": 7832,
+      "genuine_raw_mean": 0.25247918991815477,
+      "genuine_rot_mean": 0.2383480980282738,
+      "impostor_raw_mean": 0.343439150879405,
+      "impostor_rot_mean": 0.3180800721399387,
+      "raw_metrics": {
+        "eer": 0.27422600807432274,
+        "threshold": 0.294921875,
+        "far": 0.2746424923391216,
+        "frr": 0.27380952380952384,
+        "accuracy": 0.725375,
+        "best_accuracy": 0.983
+      },
+      "rot_metrics": {
+        "eer": 0.27237462911620214,
+        "threshold": 0.271484375,
+        "far": 0.2709397344228805,
+        "frr": 0.27380952380952384,
+        "accuracy": 0.729,
+        "best_accuracy": 0.982125
+      },
+      "raw_generalization": {
+        "cv_threshold": 0.26513671875,
+        "cv_accuracy": 0.8665,
+        "cv_balanced_accuracy": 0.7716389415827618,
+        "cv_far": 0.129341164453524,
+        "cv_frr": 0.3273809523809524
+      },
+      "rot_generalization": {
+        "cv_threshold": 0.255615234375,
+        "cv_accuracy": 0.816625,
+        "cv_balanced_accuracy": 0.7403418211002482,
+        "cv_far": 0.18003064351378958,
+        "cv_frr": 0.3392857142857143
+      },
+      "raw_separation": {
+        "mean_gap": 0.09095996096125025,
+        "d_prime": 1.116523847960334,
+        "normalized_separation": 0.427797268089832
+      },
+      "rot_separation": {
+        "mean_gap": 0.07973197411166491,
+        "d_prime": 1.063505712446525,
+        "normalized_separation": 0.41242586648805657
+      },
+      "raw_composite_score": 0.7165337227944827,
+      "rot_composite_score": 0.6981811580244949
+    },
+    {
+      "dataset": "MMU-Iris-Database",
+      "frequency": 0.041666666666666664,
+      "max_subjects": 16,
+      "max_images_per_eye": 4,
+      "max_pairs": 8000,
+      "analysis_kwargs": {
+        "gabor_frequency": 0.041666666666666664,
+        "pupil_binary_method": "mean",
+        "iris_binary_method": "mean",
+        "iris_detection_method": "autorska",
+        "pupil_threshold_factor": 3.6,
+        "iris_threshold_factor": 1.65,
+        "pupil_morph_size": 5,
+        "iris_morph_size": 9,
+        "iris_min_scale": 1.8,
+        "iris_max_scale": 4.8,
+        "radial_resolution": 64,
+        "angular_resolution": 512,
+        "excluded_degrees": 35.0,
+        "pupil_sauvola_window": 15,
+        "pupil_sauvola_k": 0.2,
+        "iris_sauvola_window": 21,
+        "iris_sauvola_k": 0.18
+      },
+      "samples_total": 128,
+      "samples_success": 128,
+      "samples_failed": 0,
+      "segmentation_success_rate": 1.0,
+      "mean_pupil_radius": 71.28672929347353,
+      "mean_iris_radius": 102.8984375,
+      "pairs_total": 8000,
+      "pairs_total_possible": 8128,
+      "genuine_pairs": 168,
+      "impostor_pairs": 7832,
+      "genuine_raw_mean": 0.25247918991815477,
+      "genuine_rot_mean": 0.2383480980282738,
+      "impostor_raw_mean": 0.343439150879405,
+      "impostor_rot_mean": 0.3180800721399387,
+      "raw_metrics": {
+        "eer": 0.27422600807432274,
+        "threshold": 0.294921875,
+        "far": 0.2746424923391216,
+        "frr": 0.27380952380952384,
+        "accuracy": 0.725375,
+        "best_accuracy": 0.983
+      },
+      "rot_metrics": {
+        "eer": 0.27237462911620214,
+        "threshold": 0.271484375,
+        "far": 0.2709397344228805,
+        "frr": 0.27380952380952384,
+        "accuracy": 0.729,
+        "best_accuracy": 0.982125
+      },
+      "raw_generalization": {
+        "cv_threshold": 0.26513671875,
+        "cv_accuracy": 0.8665,
+        "cv_balanced_accuracy": 0.7716389415827618,
+        "cv_far": 0.129341164453524,
+        "cv_frr": 0.3273809523809524
+      },
+      "rot_generalization": {
+        "cv_threshold": 0.255615234375,
+        "cv_accuracy": 0.816625,
+        "cv_balanced_accuracy": 0.7403418211002482,
+        "cv_far": 0.18003064351378958,
+        "cv_frr": 0.3392857142857143
+      },
+      "raw_separation": {
+        "mean_gap": 0.09095996096125025,
+        "d_prime": 1.116523847960334,
+        "normalized_separation": 0.427797268089832
+      },
+      "rot_separation": {
+        "mean_gap": 0.07973197411166491,
+        "d_prime": 1.063505712446525,
+        "normalized_separation": 0.41242586648805657
+      },
+      "raw_composite_score": 0.7165337227944827,
+      "rot_composite_score": 0.6981811580244949
+    }
+  ]
+}

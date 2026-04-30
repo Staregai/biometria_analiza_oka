@@ -1,0 +1,319 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[polish]{babel}
+\usepackage{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath}
+\usepackage{float}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{array}
+
+\geometry{margin=2.5cm}
+\hypersetup{
+    colorlinks=true,
+    linkcolor=black,
+    urlcolor=blue
+}
+
+\title{Rozpoznawanie czlowieka na podstawie obrazu teczowki}
+\author{Biometria -- projekt 2}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\section{Cel i zakres}
+
+Celem projektu bylo zbudowanie kompletnego systemu rozpoznawania osoby na podstawie obrazu teczowki:
+\begin{enumerate}
+    \item segmentacja zrenicy i granicy zewnetrznej teczowki,
+    \item normalizacja obszaru teczowki do postaci prostokatnej,
+    \item budowa kodu binarnego inspirowanego metoda Daugmana,
+    \item porownanie kodow odlegloscia Hamminga z kompensacja malego obrotu.
+\end{enumerate}
+
+Raport zostal zaktualizowany do obecnej wersji repo. Stare wykresy, ktorych nie ma juz w projekcie, zostaly usuniete i zastapione tabelami opartymi o pliki JSON z wynikami.
+
+\section{Struktura rozwiazania}
+
+Najwazniejsze pliki:
+\begin{itemize}
+    \item \texttt{image\_processor.py} -- operacje na obrazie (gray, histogram equalization, binaryzacja, morfologia, skladowe spojne),
+    \item \texttt{iris\_processor.py} -- segmentacja zrenicy i teczowki, normalizacja, kodowanie, porownanie kodow,
+    \item \texttt{app.py} -- GUI z podgladem etapow i wyniku koncowego,
+    \item \texttt{tune\_mmu.py}, \texttt{evaluate\_mmu.py}, \texttt{run\_pipeline.py} -- tuning i ewaluacja eksperymentalna,
+    \item \texttt{full\_freqscan.json}, \texttt{full\_tuning\_seed42.json}, \texttt{full\_tuning\_seed57.json}, \texttt{full\_final\_eval.json}, \texttt{full\_summary.json} -- zapis wynikow.
+\end{itemize}
+
+\section{Metody zastosowane w implementacji}
+
+\subsection{Wstepne przetwarzanie}
+
+Pipeline startuje od konwersji do skali szarosci (luma), a nastepnie wykonywane jest wyrownywanie histogramu. W obecnym kodzie segmentacja zrenicy opiera sie glownie na obrazie \emph{przed} equalizacja, natomiast segmentacja teczowki i normalizacja korzystaja z obrazu wzmocnionego.
+
+\subsection{Segmentacja zrenicy}
+
+W \texttt{build\_dark\_mask} zaimplementowano trzy metody binaryzacji ciemnych obszarow:
+\begin{itemize}
+    \item \texttt{mean} (prog globalny z \(\overline{I}/\alpha\)),
+    \item \texttt{otsu},
+    \item \texttt{sauvola} (prog lokalny).
+\end{itemize}
+
+Nastepnie stosowane sa kroki poprawiajace stabilnosc:
+\begin{itemize}
+    \item ograniczenie obszaru poszukiwan zrenicy do elipsy ROI (funkcja \texttt{focus\_pupil\_search\_region}),
+    \item refinacja progow dla zrenicy na percentylach centralnego ROI (\(4\%\) do \(26\%\)),
+    \item morfologia \texttt{open -> close} (dla zrenicy close ma mniejszy kernel, aby ograniczyc sklejanie z powieka),
+    \item etykietowanie skladowych spojnych i filtracja po udziale pola (\(0.0008 \le area/img \le 0.16\)),
+    \item ocena skladowej: czesc geometryczna + czesc fotometryczna (ciemne wnetrze, kontrast do pierscienia wokol zrenicy).
+\end{itemize}
+
+Srodek zrenicy wyznaczany jest jako centroid wazony ciemnoscia:
+\[
+w(x,y)=256-I(x,y), \quad
+c_x=\frac{\sum xw}{\sum w}, \quad
+c_y=\frac{\sum yw}{\sum w}.
+\]
+
+Promien jest doprecyzowywany profilem radialnym. Dla kolejnych promieni liczony jest skok jasnosci i kontrast, dodatkowo z \emph{dark prior}, aby unikac przeskoku na granice teczowki:
+\[
+S_p(r)\propto \left(\overline{I}(r+1)-\overline{I}(r-1)\right)+0.7\left(\overline{I}_{out}(r)-\overline{I}_{in}(r)\right).
+\]
+
+Dla \texttt{sauvola} dodano fallback do globalnego progu \texttt{mean}, jesli kandydat fallback ma lepsza ocene fotometryczna.
+
+\subsection{Segmentacja granicy teczowki}
+
+Maska kandydacka teczowki budowana jest analogicznie przez binaryzacje + morfologie + refinacje progu (percentyle \(20\%-50\%\) w pierscieniu wokol zrenicy).
+
+W kodzie sa trzy warianty detekcji promienia:
+\begin{itemize}
+    \item \texttt{projekcje} -- profil pokrycia maski na okregach,
+    \item \texttt{autorska/radial} -- profil radialny jasnosci po bokach oka (z wycieciem gor/dol),
+    \item \texttt{hybrid} -- laczenie wynikow projekcyjnego i radialnego (z lekkim udzialem maski).
+\end{itemize}
+
+Po wyborze metody promien jest dodatkowo klamrowany do zakresu wynikajacego z:
+\begin{itemize}
+    \item \texttt{iris\_min\_scale}, \texttt{iris\_max\_scale},
+    \item odleglosci od granic obrazu.
+\end{itemize}
+
+\subsection{Normalizacja i kodowanie}
+
+Obszar miedzy zrenica i granica teczowki rozwijany jest metoda rubber-sheet:
+\[
+r(\rho)=r_p+\rho(r_i-r_p),\quad
+x=c_x+r(\rho)\cos\theta,\quad
+y=c_y+r(\rho)\sin\theta.
+\]
+
+Po normalizacji:
+\begin{itemize}
+    \item obraz dzielony jest na 8 pasow radialnych,
+    \item dla kazdego pasa budowany jest sygnal 1D (wazone usrednianie Gaussowskie),
+    \item sygnaly sa kodowane zespolona falka Gabora,
+    \item znak czesci rzeczywistej i urojonej daje 2 bity na probe.
+\end{itemize}
+
+Dla 8 pasow i 128 probek na pas:
+\[
+8 \cdot 128 \cdot 2 = 2048 \text{ bity kodu.}
+\]
+
+\subsection{Porownanie kodow}
+
+Podstawowa miara:
+\[
+HD(A,B)=\frac{1}{N}\sum_{i=1}^{N}[A_i\neq B_i].
+\]
+
+Stosowana jest tez kompensacja niewielkiego obrotu (przesuniecia katowego) przez przeglad przesuniec \(\pm\) \texttt{max\_shift} i wybor minimalnego HD.
+
+\section{Wizualizacja etapow i wyniku (obrazy z \texttt{res/})}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{res/aeval1_dashboard_etapy.png}
+        \caption{Aeval1 -- etapy.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{res/aeval1_dashboard_wynik_koncowy.png}
+        \caption{Aeval1 -- wynik koncowy + kod.}
+    \end{subfigure}
+    \caption{Przyklad dashboardu dla obrazu A (etapy i final).}
+    \label{fig:dash_aeval1}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{res/chongpkl1_dashboard_etapy.png}
+        \caption{Chongpkl1 -- etapy.}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{res/chongpkl1_dashboard_wynik_koncowy.png}
+        \caption{Chongpkl1 -- wynik koncowy + kod.}
+    \end{subfigure}
+    \caption{Przyklad dashboardu dla innej probki z bazy MMU.}
+    \label{fig:dash_chong1}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{res/porownanie_chongpkl1_vs_chongpkl4_dashboard.png}
+        \caption{Para genuine (ten sam podmiot).}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.49\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{res/porownanie_chongpkl1_vs_aeval1_dashboard.png}
+        \caption{Para impostor (rozni podmioty).}
+    \end{subfigure}
+    \caption{Porownanie kodow teczowki w GUI.}
+    \label{fig:dash_compare}
+\end{figure}
+
+\section{Eksperymenty -- czestotliwosc Gabora (tabela zamiast wykresu)}
+
+Na etapie skanu czestotliwosci (\texttt{full\_freqscan.json}) testowano:
+\[
+\left\{\frac{1}{128},\frac{1}{96},\frac{1}{64},\frac{1}{48},\frac{1}{32},\frac{1}{24}\right\}.
+\]
+
+\begin{table}[H]
+    \centering
+    \caption{Skan czestotliwosci Gabora (metryki po kompensacji obrotu).}
+    \begin{tabular}{rcccccc}
+        \toprule
+        \(f\) & Samples OK & Acc & EER & CV bal. acc & Composite & Wybor \\
+        \midrule
+        0.0078125 & 128 & 0.7198 & 0.2800 & 0.7111 & 0.6724 & \\
+        0.0104167 & 128 & 0.7198 & 0.2800 & 0.7111 & 0.6724 & \\
+        0.0156250 & 128 & 0.7198 & 0.2800 & 0.7111 & 0.6724 & \\
+        0.0208333 & 128 & 0.7290 & 0.2724 & 0.7403 & 0.6982 & \textbf{tak} \\
+        0.0312500 & 128 & 0.7290 & 0.2724 & 0.7403 & 0.6982 & \\
+        0.0416667 & 128 & 0.7290 & 0.2724 & 0.7403 & 0.6982 & \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+W dalszym pipeline wybrano \(f=0.0208333 \approx 1/48\).
+
+\section{Tuning parametrow (tabele zamiast wykresow)}
+
+\begin{table}[H]
+    \centering
+    \caption{Najlepsze wyniki random search dla dwoch ziaren.}
+    \begin{tabular}{rcccccc}
+        \toprule
+        Seed & Composite & Acc & EER & Samples OK & Failed & CV bal. acc \\
+        \midrule
+        42 & 0.7793 & 0.9798 & 0.2892 & 96 & 0 & 0.8257 \\
+        57 & 0.7719 & 0.9808 & 0.2744 & 86 & 10 & 0.8430 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+Do finalnej ewaluacji wybrano seed 42 (najwyzszy composite score i 100\% skutecznosci segmentacji na zbiorze tuningowym).
+
+\begin{table}[H]
+    \centering
+    \caption{Najlepsza konfiguracja (zapisana w \texttt{full\_summary.json}).}
+    \begin{tabular}{ll}
+        \toprule
+        Parametr & Wartosc \\
+        \midrule
+        pupil\_binary\_method & mean \\
+        iris\_binary\_method & otsu \\
+        iris\_detection\_method & projekcje \\
+        pupil\_threshold\_factor & 3.23 \\
+        iris\_threshold\_factor & 1.47 \\
+        pupil\_morph\_size & 7 \\
+        iris\_morph\_size & 9 \\
+        iris\_min\_scale / iris\_max\_scale & 1.65 / 4.7 \\
+        radial\_resolution / angular\_resolution & 80 / 384 \\
+        excluded\_degrees & 26.9 \\
+        gabor\_frequency & 0.0208333 (\(\approx 1/48\)) \\
+        pupil\_sauvola (window, k) & (15, 0.17) \\
+        iris\_sauvola (window, k) & (25, 0.23) \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Finalna ewaluacja MMU}
+
+Dane pochodza z \texttt{full\_final\_eval.json}:
+\begin{itemize}
+    \item 24 osoby,
+    \item 4 obrazy na oko,
+    \item 192 probki lacznie,
+    \item 15000 porownan par (167 genuine, 14833 impostor),
+    \item skutecznosc segmentacji: 100\%.
+\end{itemize}
+
+\begin{table}[H]
+    \centering
+    \caption{Podstawowe statystyki segmentacji i dystansow.}
+    \begin{tabular}{lr}
+        \toprule
+        Metryka & Wartosc \\
+        \midrule
+        Sredni promien zrenicy & 74.8468 \\
+        Sredni promien teczowki & 129.0729 \\
+        Sredni HD genuine (raw / rot) & 0.2097 / 0.1977 \\
+        Sredni HD impostor (raw / rot) & 0.3469 / 0.3227 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\begin{table}[H]
+    \centering
+    \caption{Metryki klasyfikacyjne (wariant po kompensacji obrotu).}
+    \begin{tabular}{lr}
+        \toprule
+        Metryka & Wartosc \\
+        \midrule
+        Threshold (EER) & 0.2544 \\
+        FAR & 0.1625 \\
+        FRR & 0.1617 \\
+        EER & 0.1621 \\
+        Accuracy (dla progu EER) & 0.8375 \\
+        Best accuracy (sweep) & 0.9913 \\
+        CV threshold & 0.2490 \\
+        CV accuracy & 0.8567 \\
+        CV balanced accuracy & 0.8329 \\
+        \(d'\) & 1.9548 \\
+        Composite score & 0.8088 \\
+        \bottomrule
+    \end{tabular}
+\end{table}
+
+\section{Wnioski}
+
+Zaimplementowany system realizuje kompletny pipeline rozpoznawania teczowki i zostal zweryfikowany na MMU Iris Dataset.
+Najwazniejsze obserwacje:
+\begin{itemize}
+    \item najwrazliwszym etapem pozostaje segmentacja, szczegolnie stabilna lokalizacja zrenicy przy silnych refleksach i zaslonieciach powieka,
+    \item strojenie parametrow istotnie poprawia separacje klas i metryki koncowe,
+    \item finalna konfiguracja (mean + otsu + projekcje, \(f\approx 1/48\)) daje bardzo dobra separacje genuine/impostor przy zachowaniu 100\% segmentacji w finalnej probie.
+\end{itemize}
+
+\end{document}
+
